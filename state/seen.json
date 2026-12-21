@@ -42,7 +42,7 @@
     "when": "2026-12-21T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1065,
+    "ratio": 0.1091,
     "attrs": [
       "12-plus",
       "2d",
@@ -897,7 +897,7 @@
     "when": "2026-12-31T16:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5948,
+    "ratio": 0.587,
     "attrs": [
       "12-plus",
       "2d",
