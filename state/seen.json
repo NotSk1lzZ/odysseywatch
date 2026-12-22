@@ -1,67 +1,10 @@
 {
-  "291589": {
-    "film": "Duna: část třetí",
-    "when": "2026-12-22T09:00:00",
-    "auditorium": "IMAX VOLVO",
-    "soldOut": false,
-    "ratio": 0.1688,
-    "attrs": [
-      "12-plus",
-      "2d",
-      "70-mm",
-      "action",
-      "adventure",
-      "drama",
-      "first-subbed-lang-cs",
-      "sci-fi",
-      "subbed"
-    ],
-    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291589?lang=cs"
-  },
-  "291590": {
-    "film": "Duna: část třetí",
-    "when": "2026-12-22T12:20:00",
-    "auditorium": "IMAX VOLVO",
-    "soldOut": false,
-    "ratio": 0.1351,
-    "attrs": [
-      "12-plus",
-      "2d",
-      "70-mm",
-      "action",
-      "adventure",
-      "drama",
-      "first-subbed-lang-cs",
-      "sci-fi",
-      "subbed"
-    ],
-    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291590?lang=cs"
-  },
-  "291591": {
-    "film": "Duna: část třetí",
-    "when": "2026-12-22T15:40:00",
-    "auditorium": "IMAX VOLVO",
-    "soldOut": false,
-    "ratio": 0.1169,
-    "attrs": [
-      "12-plus",
-      "2d",
-      "70-mm",
-      "action",
-      "adventure",
-      "drama",
-      "first-subbed-lang-cs",
-      "sci-fi",
-      "subbed"
-    ],
-    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291591?lang=cs"
-  },
   "291592": {
     "film": "Duna: část třetí",
     "when": "2026-12-22T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.0779,
+    "ratio": 0.0831,
     "attrs": [
       "12-plus",
       "2d",
@@ -80,7 +23,7 @@
     "when": "2026-12-22T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1636,
+    "ratio": 0.1532,
     "attrs": [
       "12-plus",
       "2d",
@@ -99,7 +42,7 @@
     "when": "2026-12-23T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1818,
+    "ratio": 0.1792,
     "attrs": [
       "12-plus",
       "2d",
@@ -118,7 +61,7 @@
     "when": "2026-12-23T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1688,
+    "ratio": 0.1714,
     "attrs": [
       "12-plus",
       "2d",
@@ -156,7 +99,7 @@
     "when": "2026-12-23T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.0987,
+    "ratio": 0.1013,
     "attrs": [
       "12-plus",
       "2d",
@@ -175,7 +118,7 @@
     "when": "2026-12-23T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1792,
+    "ratio": 0.1818,
     "attrs": [
       "12-plus",
       "2d",
@@ -213,7 +156,7 @@
     "when": "2026-12-24T13:50:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2623,
+    "ratio": 0.2519,
     "attrs": [
       "12-plus",
       "2d",
@@ -232,7 +175,7 @@
     "when": "2026-12-25T14:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2286,
+    "ratio": 0.226,
     "attrs": [
       "12-plus",
       "2d",
@@ -270,7 +213,7 @@
     "when": "2026-12-25T20:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2727,
+    "ratio": 0.2675,
     "attrs": [
       "12-plus",
       "2d",
@@ -289,7 +232,7 @@
     "when": "2026-12-26T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3766,
+    "ratio": 0.3662,
     "attrs": [
       "12-plus",
       "2d",
@@ -327,7 +270,7 @@
     "when": "2026-12-26T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2753,
+    "ratio": 0.2649,
     "attrs": [
       "12-plus",
       "2d",
@@ -346,7 +289,7 @@
     "when": "2026-12-26T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2364,
+    "ratio": 0.2052,
     "attrs": [
       "12-plus",
       "2d",
@@ -365,7 +308,7 @@
     "when": "2026-12-26T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3636,
+    "ratio": 0.361,
     "attrs": [
       "12-plus",
       "2d",
@@ -384,7 +327,7 @@
     "when": "2026-12-27T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3351,
+    "ratio": 0.3117,
     "attrs": [
       "12-plus",
       "2d",
@@ -403,7 +346,7 @@
     "when": "2026-12-27T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2416,
+    "ratio": 0.2312,
     "attrs": [
       "12-plus",
       "2d",
@@ -422,7 +365,7 @@
     "when": "2026-12-27T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2,
+    "ratio": 0.2026,
     "attrs": [
       "12-plus",
       "2d",
@@ -460,7 +403,7 @@
     "when": "2026-12-27T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3247,
+    "ratio": 0.3221,
     "attrs": [
       "12-plus",
       "2d",
@@ -479,7 +422,7 @@
     "when": "2026-12-28T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3558,
+    "ratio": 0.3247,
     "attrs": [
       "12-plus",
       "2d",
@@ -498,7 +441,7 @@
     "when": "2026-12-28T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2104,
+    "ratio": 0.2052,
     "attrs": [
       "12-plus",
       "2d",
@@ -536,7 +479,7 @@
     "when": "2026-12-28T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.1974,
+    "ratio": 0.1922,
     "attrs": [
       "12-plus",
       "2d",
@@ -574,7 +517,7 @@
     "when": "2026-12-29T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3377,
+    "ratio": 0.3273,
     "attrs": [
       "12-plus",
       "2d",
@@ -593,7 +536,7 @@
     "when": "2026-12-29T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2416,
+    "ratio": 0.2364,
     "attrs": [
       "12-plus",
       "2d",
@@ -612,7 +555,7 @@
     "when": "2026-12-29T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2182,
+    "ratio": 0.2078,
     "attrs": [
       "12-plus",
       "2d",
@@ -631,7 +574,7 @@
     "when": "2026-12-29T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.213,
+    "ratio": 0.2104,
     "attrs": [
       "12-plus",
       "2d",
@@ -650,7 +593,7 @@
     "when": "2026-12-29T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3325,
+    "ratio": 0.3143,
     "attrs": [
       "12-plus",
       "2d",
@@ -669,7 +612,7 @@
     "when": "2026-12-30T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.361,
+    "ratio": 0.3481,
     "attrs": [
       "12-plus",
       "2d",
@@ -688,7 +631,7 @@
     "when": "2026-12-30T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2468,
+    "ratio": 0.2442,
     "attrs": [
       "12-plus",
       "2d",
@@ -707,7 +650,7 @@
     "when": "2026-12-30T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2182,
+    "ratio": 0.2338,
     "attrs": [
       "12-plus",
       "2d",
@@ -745,7 +688,7 @@
     "when": "2026-12-30T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3506,
+    "ratio": 0.3247,
     "attrs": [
       "12-plus",
       "2d",
@@ -764,7 +707,7 @@
     "when": "2026-12-31T09:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5039,
+    "ratio": 0.4416,
     "attrs": [
       "12-plus",
       "2d",
@@ -783,7 +726,7 @@
     "when": "2026-12-31T12:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.4234,
+    "ratio": 0.3922,
     "attrs": [
       "12-plus",
       "2d",
@@ -802,7 +745,7 @@
     "when": "2026-12-31T16:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.4286,
+    "ratio": 0.3818,
     "attrs": [
       "12-plus",
       "2d",
@@ -815,5 +758,480 @@
       "subbed"
     ],
     "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/301993?lang=cs"
+  },
+  "307395": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-01T14:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9247,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307395?lang=cs"
+  },
+  "307398": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-01T17:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7922,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307398?lang=cs"
+  },
+  "307399": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-01T20:40:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.8675,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307399?lang=cs"
+  },
+  "307401": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-02T09:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9169,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307401?lang=cs"
+  },
+  "307402": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-02T12:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7714,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307402?lang=cs"
+  },
+  "307403": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-02T15:40:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.6727,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307403?lang=cs"
+  },
+  "307404": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-02T19:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7117,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307404?lang=cs"
+  },
+  "307405": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-02T22:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9299,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307405?lang=cs"
+  },
+  "307406": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-03T09:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9532,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307406?lang=cs"
+  },
+  "307407": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-03T12:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.8026,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307407?lang=cs"
+  },
+  "307408": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-03T15:40:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.774,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307408?lang=cs"
+  },
+  "307409": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-03T19:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7896,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307409?lang=cs"
+  },
+  "307410": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-03T22:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9792,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307410?lang=cs"
+  },
+  "307411": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-04T12:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9818,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307411?lang=cs"
+  },
+  "307413": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-04T15:10:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9455,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307413?lang=cs"
+  },
+  "307414": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-04T18:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.813,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307414?lang=cs"
+  },
+  "307415": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-04T21:30:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9247,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307415?lang=cs"
+  },
+  "307418": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-05T12:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9844,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307418?lang=cs"
+  },
+  "307419": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-05T15:10:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9688,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307419?lang=cs"
+  },
+  "307420": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-05T18:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7662,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307420?lang=cs"
+  },
+  "307424": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-05T21:30:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9325,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307424?lang=cs"
+  },
+  "307425": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-06T12:00:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9584,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307425?lang=cs"
+  },
+  "307426": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-06T15:10:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.961,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307426?lang=cs"
+  },
+  "307427": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-06T18:20:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.7532,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307427?lang=cs"
+  },
+  "307428": {
+    "film": "Duna: část třetí",
+    "when": "2027-01-06T21:30:00",
+    "auditorium": "IMAX VOLVO",
+    "soldOut": false,
+    "ratio": 0.9377,
+    "attrs": [
+      "12-plus",
+      "2d",
+      "70-mm",
+      "action",
+      "adventure",
+      "drama",
+      "first-subbed-lang-cs",
+      "sci-fi",
+      "subbed"
+    ],
+    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307428?lang=cs"
   }
 }
