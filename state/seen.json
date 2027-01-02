@@ -1,29 +1,10 @@
 {
-  "307399": {
-    "film": "Duna: část třetí",
-    "when": "2027-01-01T20:40:00",
-    "auditorium": "IMAX VOLVO",
-    "soldOut": false,
-    "ratio": 0.2026,
-    "attrs": [
-      "12-plus",
-      "2d",
-      "70-mm",
-      "action",
-      "adventure",
-      "drama",
-      "first-subbed-lang-cs",
-      "sci-fi",
-      "subbed"
-    ],
-    "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307399?lang=cs"
-  },
   "307401": {
     "film": "Duna: část třetí",
     "when": "2027-01-02T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3506,
+    "ratio": 0.3455,
     "attrs": [
       "12-plus",
       "2d",
@@ -42,7 +23,7 @@
     "when": "2027-01-02T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2571,
+    "ratio": 0.2519,
     "attrs": [
       "12-plus",
       "2d",
@@ -61,7 +42,7 @@
     "when": "2027-01-02T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2364,
+    "ratio": 0.2312,
     "attrs": [
       "12-plus",
       "2d",
@@ -99,7 +80,7 @@
     "when": "2027-01-02T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3688,
+    "ratio": 0.3558,
     "attrs": [
       "12-plus",
       "2d",
@@ -156,7 +137,7 @@
     "when": "2027-01-03T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.2623,
+    "ratio": 0.2571,
     "attrs": [
       "12-plus",
       "2d",
@@ -175,7 +156,7 @@
     "when": "2027-01-03T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3065,
+    "ratio": 0.3013,
     "attrs": [
       "12-plus",
       "2d",
@@ -194,7 +175,7 @@
     "when": "2027-01-03T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5143,
+    "ratio": 0.4987,
     "attrs": [
       "12-plus",
       "2d",
@@ -251,7 +232,7 @@
     "when": "2027-01-04T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3844,
+    "ratio": 0.3792,
     "attrs": [
       "12-plus",
       "2d",
@@ -308,7 +289,7 @@
     "when": "2027-01-05T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5792,
+    "ratio": 0.574,
     "attrs": [
       "12-plus",
       "2d",
@@ -327,7 +308,7 @@
     "when": "2027-01-05T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.3506,
+    "ratio": 0.3455,
     "attrs": [
       "12-plus",
       "2d",
@@ -365,7 +346,7 @@
     "when": "2027-01-06T12:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.6208,
+    "ratio": 0.6182,
     "attrs": [
       "12-plus",
       "2d",
@@ -384,7 +365,7 @@
     "when": "2027-01-06T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5532,
+    "ratio": 0.5481,
     "attrs": [
       "12-plus",
       "2d",
@@ -441,7 +422,7 @@
     "when": "2027-01-07T12:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8468,
+    "ratio": 0.8416,
     "attrs": [
       "12-plus",
       "2d",
@@ -479,7 +460,7 @@
     "when": "2027-01-07T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5351,
+    "ratio": 0.5091,
     "attrs": [
       "12-plus",
       "2d",
@@ -498,7 +479,7 @@
     "when": "2027-01-07T21:30:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.7584,
+    "ratio": 0.7273,
     "attrs": [
       "12-plus",
       "2d",
@@ -517,7 +498,7 @@
     "when": "2027-01-08T12:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8519,
+    "ratio": 0.8468,
     "attrs": [
       "12-plus",
       "2d",
@@ -536,7 +517,7 @@
     "when": "2027-01-08T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.7325,
+    "ratio": 0.7091,
     "attrs": [
       "12-plus",
       "2d",
@@ -555,7 +536,7 @@
     "when": "2027-01-08T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5065,
+    "ratio": 0.5013,
     "attrs": [
       "12-plus",
       "2d",
@@ -574,7 +555,7 @@
     "when": "2027-01-08T21:30:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.6519,
+    "ratio": 0.626,
     "attrs": [
       "12-plus",
       "2d",
@@ -612,7 +593,7 @@
     "when": "2027-01-09T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5195,
+    "ratio": 0.4857,
     "attrs": [
       "12-plus",
       "2d",
@@ -631,7 +612,7 @@
     "when": "2027-01-09T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.4468,
+    "ratio": 0.4442,
     "attrs": [
       "12-plus",
       "2d",
@@ -650,7 +631,7 @@
     "when": "2027-01-09T19:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5039,
+    "ratio": 0.4987,
     "attrs": [
       "12-plus",
       "2d",
@@ -669,7 +650,7 @@
     "when": "2027-01-09T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.6805,
+    "ratio": 0.6753,
     "attrs": [
       "12-plus",
       "2d",
@@ -688,7 +669,7 @@
     "when": "2027-01-10T09:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.6701,
+    "ratio": 0.6597,
     "attrs": [
       "12-plus",
       "2d",
@@ -707,7 +688,7 @@
     "when": "2027-01-10T12:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5948,
+    "ratio": 0.5818,
     "attrs": [
       "12-plus",
       "2d",
@@ -726,7 +707,7 @@
     "when": "2027-01-10T15:40:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5662,
+    "ratio": 0.5273,
     "attrs": [
       "12-plus",
       "2d",
@@ -764,7 +745,7 @@
     "when": "2027-01-10T22:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8571,
+    "ratio": 0.8494,
     "attrs": [
       "12-plus",
       "2d",
@@ -783,7 +764,7 @@
     "when": "2027-01-11T12:00:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8961,
+    "ratio": 0.8909,
     "attrs": [
       "12-plus",
       "2d",
@@ -802,7 +783,7 @@
     "when": "2027-01-11T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8312,
+    "ratio": 0.8182,
     "attrs": [
       "12-plus",
       "2d",
@@ -821,7 +802,7 @@
     "when": "2027-01-11T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.626,
+    "ratio": 0.6104,
     "attrs": [
       "12-plus",
       "2d",
@@ -840,7 +821,7 @@
     "when": "2027-01-11T21:30:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.7922,
+    "ratio": 0.774,
     "attrs": [
       "12-plus",
       "2d",
@@ -878,7 +859,7 @@
     "when": "2027-01-12T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8545,
+    "ratio": 0.8442,
     "attrs": [
       "12-plus",
       "2d",
@@ -916,7 +897,7 @@
     "when": "2027-01-12T21:30:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8078,
+    "ratio": 0.7974,
     "attrs": [
       "12-plus",
       "2d",
@@ -954,7 +935,7 @@
     "when": "2027-01-13T15:10:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.8675,
+    "ratio": 0.8545,
     "attrs": [
       "12-plus",
       "2d",
@@ -973,7 +954,7 @@
     "when": "2027-01-13T18:20:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.5766,
+    "ratio": 0.5714,
     "attrs": [
       "12-plus",
       "2d",
@@ -992,7 +973,7 @@
     "when": "2027-01-13T21:30:00",
     "auditorium": "IMAX VOLVO",
     "soldOut": false,
-    "ratio": 0.7714,
+    "ratio": 0.761,
     "attrs": [
       "12-plus",
       "2d",
